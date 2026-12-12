@@ -78,6 +78,24 @@
   <img src="https://shields.io" alt="T-SQL" />
   <img src="https://shields.io" alt="SSMS" />
 </div>
+### :hammer_and_wrench: Languages and Tools :
+<div align="center">
+  <img src="https://githubusercontent.com" width="300" height="300" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://skillicons.dev" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://shields.io" alt="SQL Server" />
+  <img src="https://shields.io" alt="T-SQL" />
+  <img src="https://shields.io" alt="SSMS" />
+</div>
 
 
 ---
