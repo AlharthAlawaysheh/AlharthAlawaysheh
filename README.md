@@ -38,6 +38,12 @@
   <img width="600px" src="https://skillicons.dev/icons?i=cpp,cs,dotnet,git,vscode,visualstudio&perline=12" />
 </div>
 
+<div align="center">
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" />
+  <img src="https://img.shields.io/badge/T--SQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" />
+  <img src="https://img.shields.io/badge/SSMS-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" />
+</div>
+
 ---
 
 ## 🚀 Featured Projects
