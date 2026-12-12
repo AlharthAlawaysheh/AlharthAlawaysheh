@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Alharth Alawaysheh</h1>
 
-<h3 align="center">Backend .NET Developer | Building Secure, Scalable APIs & Data-Driven Systems</h3>
+<h3 align="center">Backend .NET Developer | Backend .NET Developer | ASP.NET Web API | C# | SQL Server | RESTful APIs</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/alharth-alawaysheh-95065a319/" target="_blank">
