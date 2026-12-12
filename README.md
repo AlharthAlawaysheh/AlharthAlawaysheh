@@ -58,6 +58,20 @@
 
 ---
 
+---
+
+### :hammer_and_wrench: Languages and Tools :
+<div align="center">
+  <img src="https://media.giphy.com/media/VPnfM9bmR0ZaQo3qtK/giphy.gif" width="300" height="300"/>
+</div>
+<div align="center">
+ <img width="600px"src="https://skillicons.dev/icons?i=html,css,js,react,cpp,cs,dotnet,git,vscode,visualstudio&perline=12"  />
+</div>
+
+---
+
+
+
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -70,6 +84,18 @@
 </p>
 
 ---
+
+
+---
+
+### :fire: My Stats :
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=HananeAitBenYachou&theme=algolia&border_radius=4.6)](https://git.io/streak-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=HananeAitBenYachou&layout=compact&theme=algolia)](https://github.com/anuraghazra/github-readme-stats)
+
+
+---
+
+
 
 ## 📫 Connect With Me
 
