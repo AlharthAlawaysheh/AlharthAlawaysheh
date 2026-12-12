@@ -16,13 +16,11 @@
 
 ---
 
-## 🧑‍💻 About Me
+## About Me
 
 **Backend .NET Developer** with hands-on experience building multi-layer applications and **RESTful APIs** using **C#**, **ASP.NET Core Web API**, **EF Core**, **ADO.NET**, and **SQL Server**.
 
 - 🎓 **Computer Engineering** graduate from **Yarmouk University** (GPA: 85.3 — Excellent)
-- 🥇 **First Place** — Backend Developer Competition, *Hisham Hijjawi Scientific Incubator, Yarmouk University*
-- 💼 Software Development Trainee at **Hisham Hijjawi Scientific Incubator**
 - 🎯 Focused on **Clean Architecture**, **secure APIs (JWT, Roles & Policies)**, and **high-performance database design**
 - 💬 Ask me about: `C#` · `ASP.NET Core Web API` · `EF Core` · `SQL Server` · `T-SQL` · `JWT` · `Clean Architecture`
 
