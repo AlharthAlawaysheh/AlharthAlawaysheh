@@ -42,16 +42,6 @@
 
 ---
 
-### 🔥 My Stats
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=AlharthMohammad&theme=algolia&border_radius=4.6)](https://git.io/streak-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AlharthMohammad&layout=compact&theme=algolia)](https://github.com/anuraghazra/github-readme-stats)
-
-</div>
-
----
 
 ## 📫 Connect With Me
 
