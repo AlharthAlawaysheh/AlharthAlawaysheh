@@ -22,7 +22,6 @@
 
 - 🎓 **Computer Engineering** graduate from **Yarmouk University** (GPA: 85.3 — Excellent)
 - 🎯 Focused on **Clean Architecture**, **secure APIs (JWT, Roles & Policies)**, and **high-performance database design**
-- 💬 Ask me about: `C#` · `ASP.NET Core Web API` · `EF Core` · `SQL Server` · `T-SQL` · `JWT` · `Clean Architecture`
 
 ---
 
