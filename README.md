@@ -20,8 +20,7 @@
 
 **Backend .NET Developer** with hands-on experience building multi-layer applications and **RESTful APIs** using **C#**, **ASP.NET Core Web API**, **EF Core**, **ADO.NET**, and **SQL Server**.
 
-- 🎓 **Computer Engineering** graduate from **Yarmouk University** (GPA: 85.3 — Excellent)
-- Focused on **Clean Architecture**, **secure APIs (JWT, Roles & Policies)**, and **high-performance database design**
+- **Computer Engineering** graduate from **Yarmouk University** (GPA: 85.3 — Excellent)
 - Focused on building impactful solutions and learning new technologies.
 
 ---
