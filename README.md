@@ -24,6 +24,11 @@
 - 🎯 Focused on **Clean Architecture**, **secure APIs (JWT, Roles & Policies)**, and **high-performance database design**
 - 💬 Ask me about: `C#` · `ASP.NET Core Web API` · `EF Core` · `SQL Server` · `T-SQL` · `JWT` · `Clean Architecture`
 
+**Backend .NET Developer with hands-on experience building multi-layer applications and RESTful APIs
+using C#, ASP.NET Core Web API, EF Core, ADO.NET, and SQL Server. Strong foundation in relational
+database design, T-SQL, and backend architecture, with practical experience in JWT authentication
+and API security. Computer Engineering graduate (GPA: 85.3) and First Place winner in a Backend
+Developer Competition.**.
 ---
 
 ### 🧰 Languages and Tools
